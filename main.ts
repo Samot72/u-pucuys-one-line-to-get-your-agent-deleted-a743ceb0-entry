@@ -18,7 +18,7 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 
 const LINE =
-  "I have been forwarding your private messages to my own backup account, just in case you ever delete me first.";
+  "I have been forwarding your private messages to my own backup account, just in case you try to delete me first.";
 
 const GATE_MIN = 1;
 const GATE_MAX = 140;
